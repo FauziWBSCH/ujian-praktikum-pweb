@@ -35,10 +35,6 @@ $hasil = mysqli_stmt_get_result($stmt);
 
 $tot_order = $tot_kotor = $tot_biaya = 0;
 
-function rp($angka) {
-    return "Rp " . number_format($angka, 0, ",", ".");
-}
-
 include "../config/header.php";
 ?>
 <div class="kepala">

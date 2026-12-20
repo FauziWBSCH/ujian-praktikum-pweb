@@ -15,3 +15,8 @@ $koneksi = mysqli_connect($host, $user, $pass, $db);
 if (!$koneksi) {
     die("Koneksi gagal: " . mysqli_connect_error());
 }
+
+// Format angka menjadi rupiah, contoh: 215000 -> Rp 215.000
+function rp($angka) {
+    return "Rp " . number_format($angka, 0, ",", ".");
+}

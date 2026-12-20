@@ -193,3 +193,51 @@ tr.total td {
     grid-template-columns: 1fr;
   }
 }
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.stat {
+  background: #fff;
+  border: 1px solid #d9dfdd;
+  border-radius: 8px;
+  padding: 16px;
+}
+.stat small {
+  display: block;
+  color: #5e6b72;
+  margin-bottom: 4px;
+}
+.stat strong {
+  font-size: 22px;
+}
+.stat.utama {
+  background: #1b2328;
+  border-color: #1b2328;
+  color: #fff;
+}
+.stat.utama small {
+  color: #c9d1d4;
+}
+.stat.utama strong {
+  font-size: 28px;
+  color: #f2b705;
+}
+.bar {
+  background: #e3e7e5;
+  border-radius: 4px;
+  height: 10px;
+  min-width: 80px;
+}
+.bar span {
+  display: block;
+  height: 100%;
+  background: #f2b705;
+  border-radius: 4px;
+}
+h2 {
+  font-size: 18px;
+  margin: 24px 0 12px;
+}
