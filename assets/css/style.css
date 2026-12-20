@@ -154,3 +154,42 @@ th {
 form.form-hapus {
   margin: 0;
 }
+.filter {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.filter div {
+  flex: 1 1 140px;
+}
+.filter label {
+  margin-top: 0;
+}
+.grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.tabel-scroll {
+  overflow-x: auto;
+}
+.angka {
+  text-align: right;
+  white-space: nowrap;
+}
+tr.total td {
+  font-weight: bold;
+  background: #eef1f0;
+}
+.kosong {
+  text-align: center;
+  color: #5e6b72;
+  padding: 24px;
+}
+@media (max-width: 600px) {
+  .grid2 {
+    grid-template-columns: 1fr;
+  }
+}

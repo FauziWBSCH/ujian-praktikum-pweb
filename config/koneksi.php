@@ -1,4 +1,5 @@
 <?php
+date_default_timezone_set("Asia/Jakarta");
 // Mulai session sekali saja (dipakai untuk menyimpan status login)
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
