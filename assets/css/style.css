@@ -67,3 +67,90 @@ button,
   background: #e3f5ec;
   color: #17694a;
 }
+.wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+.topbar {
+  background: #1b2328;
+  color: #fff;
+}
+.topbar .wrap {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  flex-wrap: wrap;
+}
+.topbar a {
+  color: #fff;
+  text-decoration: none;
+}
+.topbar nav {
+  display: flex;
+  gap: 16px;
+  margin-right: auto;
+}
+.topbar nav a:hover {
+  color: #f2b705;
+}
+.brand {
+  font-weight: bold;
+  font-size: 20px;
+  color: #f2b705;
+}
+main {
+  padding-top: 24px;
+  padding-bottom: 40px;
+}
+.kepala {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.kepala h1 {
+  margin: 0;
+  font-size: 24px;
+}
+.kartu {
+  background: #fff;
+  border: 1px solid #d9dfdd;
+  border-radius: 8px;
+  padding: 20px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+th,
+td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #d9dfdd;
+}
+th {
+  background: #eef1f0;
+  font-size: 14px;
+}
+.aksi {
+  display: flex;
+  gap: 6px;
+}
+.btn.kecil {
+  padding: 5px 10px;
+  font-size: 13px;
+}
+.btn.abu {
+  background: #e3e7e5;
+}
+.btn.merah {
+  background: #b3261e;
+  color: #fff;
+}
+form.form-hapus {
+  margin: 0;
+}
