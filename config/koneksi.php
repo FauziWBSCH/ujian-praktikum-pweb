@@ -1,0 +1,16 @@
+<?php
+// Mulai session sekali saja (dipakai untuk menyimpan status login)
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+
+$host = "localhost";
+$user = "root";
+$pass = "";
+$db   = "db_ridelog";
+
+$koneksi = mysqli_connect($host, $user, $pass, $db);
+
+if (!$koneksi) {
+    die("Koneksi gagal: " . mysqli_connect_error());
+}
