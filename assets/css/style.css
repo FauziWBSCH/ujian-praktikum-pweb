@@ -1,80 +1,159 @@
+/* ==========================================================
+   RideLog - style.css
+   Warna utama ada di bagian :root, cukup ubah di sana
+   ========================================================== */
+
+/* ---------- 1. Warna dan pengaturan dasar ---------- */
+:root {
+  --hitam: #1b2328; /* teks dan navigasi */
+  --kuning: #f2b705; /* warna aksen (tombol, judul) */
+  --latar: #f2f4f3; /* latar halaman */
+  --putih: #ffffff; /* latar kartu dan tabel */
+  --garis: #d9dfdd; /* garis pembatas */
+  --abu: #5e6b72; /* teks keterangan */
+  --merah: #b3261e;
+  --hijau: #17694a;
+}
+
 * {
   box-sizing: border-box;
 }
+
 body {
   margin: 0;
-  font-family: "Times New Roman", serif;
-  background: #f2f4f3;
-  color: #1b2328;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Arial,
+    sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  background: var(--latar);
+  color: var(--hitam);
 }
-.auth-box {
-  max-width: 360px;
-  margin: 60px auto;
-  background: #fff;
-  padding: 24px;
-  border: 1px solid #d9dfdd;
-  border-radius: 8px;
-}
-.auth-box h1 {
-  margin: 0 0 4px;
+
+h1 {
   font-size: 24px;
+  margin: 0;
 }
-.auth-box p {
-  margin: 0 0 16px;
-  color: #5e6b72;
+h2 {
+  font-size: 18px;
+  margin: 28px 0 12px;
 }
+a {
+  color: var(--hitam);
+}
+
+/* ---------- 2. Form ---------- */
 label {
   display: block;
   margin: 12px 0 4px;
   font-size: 14px;
+  font-weight: 600;
 }
+
 input,
 select,
 textarea {
   width: 100%;
-  padding: 8px 10px;
-  border: 1px solid #c8d0cd;
+  padding: 9px 10px;
+  border: 1px solid var(--garis);
   border-radius: 6px;
+  background: var(--putih);
   font: inherit;
 }
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--kuning);
+  border-color: var(--kuning);
+}
+
+/* ---------- 3. Tombol ---------- */
 button,
 .btn {
   display: inline-block;
-  padding: 9px 14px;
+  padding: 9px 16px;
   border: 0;
   border-radius: 6px;
-  background: #f2b705;
-  color: #1b2328;
-  font-weight: bold;
-  cursor: pointer;
+  background: var(--kuning);
+  color: var(--hitam);
+  font: inherit;
+  font-weight: 700;
   text-decoration: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover,
+.btn:hover {
+  filter: brightness(0.93);
+}
+
+.btn.kecil {
+  padding: 5px 10px;
+  font-size: 13px;
+}
+.btn.abu {
+  background: #e3e7e5;
+}
+.btn.merah {
+  background: var(--merah);
+  color: var(--putih);
+}
+
+/* ---------- 4. Pesan (sukses dan error) ---------- */
+.pesan {
+  padding: 10px 12px;
+  margin-bottom: 14px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+.pesan.error {
+  background: #fde8e6;
+  color: var(--merah);
+}
+.pesan.sukses {
+  background: #e3f5ec;
+  color: var(--hijau);
+}
+
+/* ---------- 5. Halaman login dan register ---------- */
+.auth-box {
+  max-width: 380px;
+  margin: 60px auto;
+  padding: 24px;
+  background: var(--putih);
+  border: 1px solid var(--garis);
+  border-top: 4px solid var(--kuning);
+  border-radius: 8px;
+}
+.auth-box h1 {
+  margin-bottom: 4px;
+}
+.auth-box p {
+  margin: 0 0 16px;
+  color: var(--abu);
 }
 .auth-box button {
   width: 100%;
   margin-top: 16px;
 }
-.pesan {
-  padding: 8px 10px;
-  border-radius: 6px;
-  margin-bottom: 8px;
-  font-size: 14px;
-}
-.pesan.error {
-  background: #fde8e6;
-  color: #b3261e;
-}
-.pesan.sukses {
-  background: #e3f5ec;
-  color: #17694a;
-}
+
+/* ---------- 6. Kerangka halaman (navigasi dan isi) ---------- */
 .wrap {
   max-width: 960px;
   margin: 0 auto;
   padding: 0 16px;
 }
+
 .topbar {
-  background: #1b2328;
-  color: #fff;
+  background: var(--hitam);
+  color: var(--putih);
+  border-bottom: 4px solid var(--kuning);
 }
 .topbar .wrap {
   display: flex;
@@ -85,7 +164,7 @@ button,
   flex-wrap: wrap;
 }
 .topbar a {
-  color: #fff;
+  color: var(--putih);
   text-decoration: none;
 }
 .topbar nav {
@@ -94,66 +173,87 @@ button,
   margin-right: auto;
 }
 .topbar nav a:hover {
-  color: #f2b705;
+  color: var(--kuning);
+}
+.topbar .user {
+  font-size: 14px;
 }
 .brand {
-  font-weight: bold;
   font-size: 20px;
-  color: #f2b705;
+  font-weight: 700;
+  color: var(--kuning);
 }
+
 main {
   padding-top: 24px;
   padding-bottom: 40px;
 }
+
 .kepala {
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin-bottom: 16px;
 }
-.kepala h1 {
-  margin: 0;
-  font-size: 24px;
-}
+
 .kartu {
-  background: #fff;
-  border: 1px solid #d9dfdd;
-  border-radius: 8px;
   padding: 20px;
+  background: var(--putih);
+  border: 1px solid var(--garis);
+  border-radius: 8px;
 }
+
+/* ---------- 7. Tabel ---------- */
 table {
   width: 100%;
   border-collapse: collapse;
-  background: #fff;
+  background: var(--putih);
+  border: 1px solid var(--garis);
 }
 th,
 td {
   padding: 10px 12px;
   text-align: left;
-  border-bottom: 1px solid #d9dfdd;
+  border-bottom: 1px solid var(--garis);
 }
 th {
   background: #eef1f0;
   font-size: 14px;
 }
+tr:hover td {
+  background: #fafbfa;
+}
+
+.tabel-scroll {
+  overflow-x: auto;
+}
+.tabel-scroll table {
+  min-width: 760px;
+}
+
+.angka {
+  text-align: right;
+  white-space: nowrap;
+}
 .aksi {
   display: flex;
   gap: 6px;
 }
-.btn.kecil {
-  padding: 5px 10px;
-  font-size: 13px;
-}
-.btn.abu {
-  background: #e3e7e5;
-}
-.btn.merah {
-  background: #b3261e;
-  color: #fff;
-}
 form.form-hapus {
   margin: 0;
 }
+
+tr.total td {
+  font-weight: 700;
+  background: #eef1f0;
+}
+.kosong {
+  text-align: center;
+  color: var(--abu);
+  padding: 24px;
+}
+
+/* ---------- 8. Filter dan form dua kolom ---------- */
 .filter {
   display: flex;
   gap: 10px;
@@ -167,32 +267,14 @@ form.form-hapus {
 .filter label {
   margin-top: 0;
 }
+
 .grid2 {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 12px;
 }
-.tabel-scroll {
-  overflow-x: auto;
-}
-.angka {
-  text-align: right;
-  white-space: nowrap;
-}
-tr.total td {
-  font-weight: bold;
-  background: #eef1f0;
-}
-.kosong {
-  text-align: center;
-  color: #5e6b72;
-  padding: 24px;
-}
-@media (max-width: 600px) {
-  .grid2 {
-    grid-template-columns: 1fr;
-  }
-}
+
+/* ---------- 9. Dashboard ---------- */
 .stat-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -200,44 +282,56 @@ tr.total td {
   margin-bottom: 20px;
 }
 .stat {
-  background: #fff;
-  border: 1px solid #d9dfdd;
-  border-radius: 8px;
   padding: 16px;
+  background: var(--putih);
+  border: 1px solid var(--garis);
+  border-radius: 8px;
 }
 .stat small {
   display: block;
-  color: #5e6b72;
+  color: var(--abu);
   margin-bottom: 4px;
 }
 .stat strong {
   font-size: 22px;
 }
+
 .stat.utama {
-  background: #1b2328;
-  border-color: #1b2328;
-  color: #fff;
+  background: var(--hitam);
+  border-color: var(--hitam);
 }
 .stat.utama small {
   color: #c9d1d4;
 }
 .stat.utama strong {
   font-size: 28px;
-  color: #f2b705;
+  color: var(--kuning);
 }
+
 .bar {
+  min-width: 80px;
+  height: 10px;
   background: #e3e7e5;
   border-radius: 4px;
-  height: 10px;
-  min-width: 80px;
 }
 .bar span {
   display: block;
   height: 100%;
-  background: #f2b705;
+  background: var(--kuning);
   border-radius: 4px;
 }
-h2 {
-  font-size: 18px;
-  margin: 24px 0 12px;
+
+/* ---------- 10. Layar kecil (HP) ---------- */
+@media (max-width: 600px) {
+  .grid2 {
+    grid-template-columns: 1fr;
+  }
+  .topbar .wrap {
+    gap: 10px;
+  }
+  .kepala {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
 }
