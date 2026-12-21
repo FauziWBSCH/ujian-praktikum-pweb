@@ -1,16 +1,11 @@
-/* ==========================================================
-   RideLog - style.css
-   Warna utama ada di bagian :root, cukup ubah di sana
-   ========================================================== */
-
 /* ---------- 1. Warna dan pengaturan dasar ---------- */
 :root {
-  --hitam: #1b2328; /* teks dan navigasi */
-  --kuning: #f2b705; /* warna aksen (tombol, judul) */
-  --latar: #f2f4f3; /* latar halaman */
-  --putih: #ffffff; /* latar kartu dan tabel */
-  --garis: #d9dfdd; /* garis pembatas */
-  --abu: #5e6b72; /* teks keterangan */
+  --hitam: #1b2328;
+  --kuning: #f2b705;
+  --latar: #f2f4f3;
+  --putih: #ffffff;
+  --garis: #d9dfdd;
+  --abu: #5e6b72;
   --merah: #b3261e;
   --hijau: #17694a;
 }
